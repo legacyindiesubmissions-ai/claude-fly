@@ -1,0 +1,129 @@
+[1775830242.5] [Cycle 1] L=0.25 R=0.60 mode=walking threat=0.08
+[1775830245.5] [Cycle 2] L=0.05 R=0.15 mode=walking threat=0.08 FLIPPED(no_contact=40)
+[1775830248.6] [Cycle 3] L=0.70 R=0.30 mode=walking threat=0.08
+[1775830251.6] [Cycle 4] L=0.05 R=0.15 mode=walking threat=0.08 FLIPPED(no_contact=23)
+[1775830254.6] [Cycle 5] L=0.70 R=0.30 mode=walking threat=0.08
+[1775830257.6] [Cycle 6] L=0.15 R=0.65 mode=walking threat=0.08
+[1775830260.6] [Cycle 7] L=0.70 R=0.30 mode=walking threat=0.08
+[1775830263.6] [Cycle 8] L=0.15 R=0.65 mode=walking threat=0.08
+[1775830266.6] [Cycle 9] L=0.70 R=0.30 mode=walking threat=0.08
+[1775830269.6] [Cycle 10] L=0.15 R=0.65 mode=walking threat=0.08
+[1775830272.6] [Cycle 11] L=0.70 R=0.30 mode=walking threat=0.08
+[1775830275.7] [Cycle 12] L=0.15 R=0.65 mode=walking threat=0.08
+[1775830278.7] [Cycle 13] L=0.70 R=0.30 mode=walking threat=0.08
+[1775830281.7] [Cycle 14] L=0.15 R=0.65 mode=walking threat=0.08
+[1775830284.7] [Cycle 15] L=0.92 R=0.00 mode=walking threat=0.08 EXPLORE(noise=0.40)
+[1775830287.7] [Cycle 16] L=0.00 R=0.85 mode=walking threat=0.08
+[1775830290.7] [Cycle 17] L=0.85 R=0.30 mode=walking threat=0.08
+[1775830294.5] [Cycle 18] L=0.15 R=0.70 mode=walking threat=0.08
+[1775830297.5] [Cycle 19] L=0.85 R=0.30 mode=walking threat=0.08
+[1775830300.5] [Cycle 20] L=0.15 R=0.70 mode=walking threat=0.08
+[1775830303.5] [Cycle 21] L=0.85 R=0.30 mode=walking threat=0.08
+[1775830306.5] [Cycle 22] L=0.20 R=0.75 mode=walking threat=0.08
+[1775830309.5] [Cycle 23] L=0.85 R=0.30 mode=walking threat=0.07
+[1775830312.5] [Cycle 24] L=0.15 R=0.70 mode=walking threat=0.07
+[1775830315.5] [Cycle 25] L=0.85 R=0.30 mode=walking threat=0.07
+[1775830318.5] [Cycle 26] L=0.15 R=0.70 mode=walking threat=0.07
+[1775830321.5] [Cycle 27] L=0.85 R=0.30 mode=walking threat=0.07
+[1775830324.5] [Cycle 28] L=0.15 R=0.70 mode=walking threat=0.07
+[1775830327.5] [Cycle 29] L=0.85 R=0.30 mode=walking threat=0.07
+[1775830330.5] [Cycle 30] L=0.15 R=0.70 mode=walking threat=0.07
+[1775830336.3] [Cycle 31] L=0.85 R=0.30 mode=walking threat=0.07
+[1775830339.3] [Cycle 32] L=0.20 R=0.75 mode=walking threat=0.07
+[1775830342.3] [Cycle 33] L=0.85 R=0.30 mode=walking threat=0.07
+[1775830345.3] [Cycle 34] L=0.15 R=0.70 mode=walking threat=0.07
+[1775830348.5] [Cycle 35] L=0.85 R=0.30 mode=walking threat=0.07
+[1775830352.4] [Cycle 36] L=0.15 R=0.70 mode=walking threat=0.07
+[1775830355.4] [Cycle 37] L=0.85 R=0.30 mode=walking threat=0.07
+[1775830358.4] [Cycle 38] L=0.15 R=0.70 mode=walking threat=0.07
+[1775830361.4] [Cycle 39] L=0.85 R=0.30 mode=walking threat=0.07
+[1775830364.4] [Cycle 40] L=0.15 R=0.70 mode=walking threat=0.07
+[1775830367.4] [Cycle 41] L=0.85 R=0.30 mode=walking threat=0.07
+[1775830370.4] [Cycle 42] L=0.15 R=0.70 mode=walking threat=0.07
+[1775830373.7] [Cycle 43] L=0.85 R=0.30 mode=walking threat=0.07
+[1775830376.7] [Cycle 44] L=0.02 R=0.04 mode=walking threat=0.07 EXPLORE(noise=0.16)
+[1775830379.7] [Cycle 45] L=0.15 R=0.55 mode=walking threat=0.07
+[1775830382.7] [Cycle 46] L=0.70 R=0.30 mode=walking threat=0.07
+[1775830386.5] [Cycle 47] L=0.15 R=0.65 mode=walking threat=0.07
+[1775830389.7] [Cycle 48] L=0.70 R=0.30 mode=walking threat=0.07
+[1775830392.7] [Cycle 49] L=0.15 R=0.65 mode=walking threat=0.07
+[1775830395.7] [Cycle 50] L=0.70 R=0.30 mode=walking threat=0.07
+[1775830398.7] [Cycle 51] L=0.15 R=0.65 mode=walking threat=0.07
+[1775830401.7] [Cycle 52] L=0.70 R=0.30 mode=walking threat=0.10
+[1775830406.4] [Cycle 53] L=0.15 R=0.65 mode=walking threat=0.10
+[1775830409.4] [Cycle 54] L=0.70 R=0.30 mode=walking threat=0.10
+[1775830412.6] [Cycle 55] L=0.15 R=0.65 mode=walking threat=0.10
+[1775830415.6] [Cycle 56] L=0.79 R=0.12 mode=walking threat=0.10 EXPLORE(noise=0.40)
+[1775830418.8] [Cycle 57] L=0.15 R=0.85 mode=walking threat=0.10
+[1775830421.8] [Cycle 58] L=0.70 R=0.30 mode=walking threat=0.10
+[1775830424.8] [Cycle 59] L=0.15 R=0.65 mode=walking threat=0.10
+[1775830428.2] [Cycle 60] L=0.70 R=0.30 mode=walking threat=0.10
+[1775830431.2] [Cycle 61] L=0.15 R=0.65 mode=walking threat=0.00 THREAT(+0.8)
+[1775830434.2] [Cycle 62] L=0.70 R=0.30 mode=walking threat=0.32 THREAT(+0.8)
+[1775830437.7] [Cycle 63] L=0.15 R=0.65 mode=walking threat=0.64 THREAT(+0.8)
+[1775830440.7] [Cycle 64] L=0.85 R=0.30 mode=walking threat=0.64 THREAT(+0.8)
+[1775830443.7] [Cycle 65] L=0.20 R=0.75 mode=walking threat=0.32 THREAT(+0.8)
+[1775830446.7] [Cycle 66] L=0.85 R=0.30 mode=walking threat=0.10
+[1775830449.7] [Cycle 67] L=0.20 R=0.75 mode=walking threat=0.10
+[1775830452.7] [Cycle 68] L=0.85 R=0.30 mode=walking threat=0.10
+[1775830455.7] [Cycle 69] L=0.20 R=0.75 mode=walking threat=0.10
+[1775830458.7] [Cycle 70] L=0.85 R=0.30 mode=walking threat=0.10
+[1775830461.7] [Cycle 71] L=0.20 R=0.75 mode=walking threat=0.10
+[1775830464.7] [Cycle 72] L=0.85 R=0.30 mode=walking threat=0.10
+[1775830467.7] [Cycle 73] L=0.15 R=0.70 mode=walking threat=0.10
+[1775830470.7] [Cycle 74] L=0.85 R=0.30 mode=walking threat=0.10
+[1775830473.7] [Cycle 75] L=0.15 R=0.70 mode=walking threat=0.10
+[1775830476.7] [Cycle 76] L=0.85 R=0.30 mode=walking threat=0.10
+[1775830479.7] [Cycle 77] L=0.15 R=0.70 mode=walking threat=0.10
+[1775830482.8] [Cycle 78] L=0.85 R=0.30 mode=walking threat=0.10
+[1775830485.8] [Cycle 79] L=0.20 R=0.75 mode=walking threat=0.10
+[1775830488.8] [Cycle 80] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830491.8] [Cycle 81] L=0.15 R=0.70 mode=walking threat=0.11
+[1775830494.8] [Cycle 82] L=0.65 R=0.30 mode=walking threat=0.11
+[1775830497.8] [Cycle 83] L=0.20 R=0.70 mode=walking threat=0.11
+[1775830500.8] [Cycle 84] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830503.8] [Cycle 85] L=0.15 R=0.70 mode=walking threat=0.11
+[1775830506.8] [Cycle 86] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830509.8] [Cycle 87] L=0.15 R=0.70 mode=walking threat=0.11
+[1775830512.8] [Cycle 88] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830515.8] [Cycle 89] L=0.15 R=0.70 mode=walking threat=0.11
+[1775830518.8] [Cycle 90] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830521.8] [Cycle 91] L=0.15 R=0.70 mode=walking threat=0.11
+[1775830524.8] [Cycle 92] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830527.8] [Cycle 93] L=0.15 R=0.70 mode=walking threat=0.11
+[1775830531.4] [Cycle 94] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830534.4] [Cycle 95] L=0.20 R=0.75 mode=walking threat=0.11
+[1775830537.5] [Cycle 96] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830540.5] [Cycle 97] L=0.20 R=0.75 mode=walking threat=0.11
+[1775830543.5] [Cycle 98] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830547.2] [Cycle 99] L=0.20 R=0.75 mode=walking threat=0.11
+[1775830550.3] [Cycle 100] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830553.3] [Cycle 101] L=0.15 R=0.70 mode=walking threat=0.11
+[1775830556.9] [Cycle 102] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830560.3] [Cycle 103] L=0.20 R=0.75 mode=walking threat=0.11
+[1775830563.3] [Cycle 104] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830566.3] [Cycle 105] L=0.20 R=0.75 mode=walking threat=0.11
+[1775830569.5] [Cycle 106] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830572.5] [Cycle 107] L=0.15 R=0.70 mode=walking threat=0.11
+[1775830575.5] [Cycle 108] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830578.6] [Cycle 109] L=0.15 R=0.70 mode=walking threat=0.11
+[1775830581.6] [Cycle 110] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830584.6] [Cycle 111] L=0.15 R=0.70 mode=walking threat=0.11
+[1775830587.6] [Cycle 112] L=0.85 R=0.30 mode=walking threat=0.11
+[1775830590.6] [Cycle 113] L=0.15 R=0.70 mode=walking threat=0.11
+[1775830593.8] [Cycle 114] L=0.75 R=0.30 mode=walking threat=0.06
+[1775830596.8] [Cycle 115] L=0.15 R=0.70 mode=walking threat=0.06
+[1775830599.8] [Cycle 116] L=0.85 R=0.30 mode=walking threat=0.06
+[1775830604.9] [Cycle 117] L=0.15 R=0.70 mode=walking threat=0.06
+[1775830607.9] [Cycle 118] L=0.85 R=0.30 mode=walking threat=0.06
+[1775830611.0] [Cycle 119] L=0.20 R=0.75 mode=walking threat=0.06
+[1775830614.0] [Cycle 120] L=0.85 R=0.30 mode=walking threat=0.06
+[1775830617.0] [Cycle 121] L=0.15 R=0.70 mode=walking threat=0.00 THREAT(+0.8)
+[1775830620.0] [Cycle 122] L=0.85 R=0.30 mode=walking threat=0.32 THREAT(+0.8)
+[1775830623.0] [Cycle 123] L=0.15 R=0.70 mode=walking threat=0.64 THREAT(+0.8)
+[1775830626.3] [Cycle 124] L=0.85 R=0.30 mode=walking threat=0.64 THREAT(+0.8)
+[1775830629.3] [Cycle 125] L=0.20 R=0.75 mode=walking threat=0.32 THREAT(+0.8)
+[1775830632.3] [Cycle 126] L=0.85 R=0.30 mode=walking threat=0.06
+[1775830635.4] [Cycle 127] L=0.15 R=0.70 mode=walking threat=0.06
+[1775830638.4] [Cycle 128] L=0.85 R=0.30 mode=walking threat=0.06
+[1775830641.4] [Cycle 129] L=0.10 R=0.70 mode=walking threat=0.06
